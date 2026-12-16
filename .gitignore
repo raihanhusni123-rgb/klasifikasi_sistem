@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Environment and credentials
+.env
+.env.*
+
+# Database
+*.sql
+*.sqlite
+*.db
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE
+.vscode/
+
+# Operating System
+.DS_Store
+Thumbs.db

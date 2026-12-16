@@ -1,0 +1,1876 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #1f2937;
+}
+
+a {
+    text-decoration: none;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ==========================
+   SIDEBAR
+========================== */
+
+.sidebar {
+    width: 260px;
+    background: #111827;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand {
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.brand-icon {
+    width: 50px;
+    height: 50px;
+    background: #2563eb;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.brand h1 {
+    font-size: 18px;
+}
+
+.brand p {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.menu {
+    padding: 20px 0;
+}
+
+.menu a {
+    display: block;
+    color: #d1d5db;
+    padding: 14px 25px;
+    transition: .2s;
+}
+
+.menu a:hover {
+    background: rgba(255,255,255,.05);
+}
+
+.menu a.active {
+    background: #2563eb;
+    color: #fff;
+}
+
+/* ==========================
+   MAIN
+========================== */
+
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
+    background: #fff;
+    padding: 25px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.topbar h2 {
+    margin-bottom: 5px;
+}
+
+.topbar p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.content {
+    padding: 25px;
+}
+
+/* ==========================
+   CARD
+========================== */
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,.05);
+}
+
+.card-title {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* ==========================
+   DASHBOARD
+========================== */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,.05);
+}
+
+.stat-card h3 {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 10px;
+}
+
+.stat-card .value {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* ==========================
+   TABLE
+========================== */
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    background: #f9fafb;
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+/* ==========================
+   FORM
+========================== */
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.form-control {
+    width: 100%;
+    height: 45px;
+    padding: 0 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+}
+
+textarea.form-control {
+    height: 120px;
+    padding: 12px;
+}
+
+.btn {
+    border: none;
+    cursor: pointer;
+    height: 45px;
+    padding: 0 20px;
+    border-radius: 8px;
+}
+
+.btn-sm {
+    height: 34px;
+    padding: 0 12px;
+    font-size: 13px;
+}
+
+.btn-primary {
+    background: #2563eb;
+    color: #fff;
+}
+
+.btn-success {
+    background: #16a34a;
+    color: #fff;
+}
+
+.btn-danger {
+    background: #dc2626;
+    color: #fff;
+}
+
+.dataset-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding: 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #f9fafb;
+}
+
+.dataset-toolbar-group {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.dataset-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dataset-import {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dataset-toolbar .btn,
+.dataset-file-picker {
+    min-width: 130px;
+    height: 42px;
+    padding: 0 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.dataset-file-picker {
+    display: flex;
+    align-items: center;
+    min-width: 190px;
+    max-width: 260px;
+    margin: 0;
+    color: #475569;
+    border: 1px solid #d1d5db;
+    background: #fff;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.dataset-file-picker span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.dataset-import input[type="file"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.dataset-alert:empty {
+    display: none;
+}
+
+.dataset-alert .alert {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.dataset-alert .alert button {
+    flex: 0 0 auto;
+}
+
+/* ==========================
+   ALERT
+========================== */
+
+.alert {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.alert-success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.alert-danger {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.report-header {
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 20px;
+}
+
+.report-header h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.report-header p {
+    color: #6b7280;
+}
+
+.card-inner {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.chart-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.chart-row {
+    display: grid;
+    grid-template-columns: 130px 1fr 50px;
+    align-items: center;
+    gap: 12px;
+}
+
+.chart-label {
+    font-weight: 600;
+}
+
+.chart-track {
+    width: 100%;
+    height: 18px;
+    background: #e5e7eb;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.chart-fill {
+    height: 100%;
+    background: #2563eb;
+    border-radius: 50px;
+}
+
+.chart-value {
+    font-weight: 700;
+    text-align: right;
+}
+
+@media print {
+    body {
+        background: #fff;
+    }
+
+    .sidebar,
+    .topbar,
+    .no-print {
+        display: none !important;
+    }
+
+    .app {
+        display: block;
+    }
+
+    .main {
+        display: block;
+    }
+
+    .content {
+        padding: 0;
+    }
+
+    .card,
+    .report-area,
+    .stat-card,
+    .card-inner {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.terminal-card {
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+.terminal-card .card-title {
+    color: #fff;
+}
+
+
+.rf-terminal {
+    background: #020617;
+    color: #22c55e;
+
+    padding: 20px;
+    border-radius: 10px;
+
+    min-height: 300px;
+    max-height: 600px;
+
+    overflow-y: auto;
+
+    font-family: Consolas, Monaco, monospace;
+    font-size: 13px;
+    line-height: 1.7;
+
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+.terminal-success {
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+.terminal-error {
+    color: #ef4444;
+    font-weight: bold;
+}
+/* =========================================
+   DATASET TAB
+   ========================================= */
+
+.dataset-tabs {
+    display: flex;
+    gap: 8px;
+    margin: 20px 0 0 0;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.dataset-tab {
+    border: none;
+    background: transparent;
+    padding: 12px 22px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #64748b;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px;
+    transition: all 0.2s ease;
+}
+
+.dataset-tab:hover {
+    color: #2563eb;
+    background: #f8fafc;
+}
+
+.dataset-tab.active {
+    color: #2563eb;
+    border-bottom-color: #2563eb;
+    background: #f8fafc;
+}
+
+
+/* Jumlah data pada tab */
+
+.tab-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 26px;
+    height: 22px;
+
+    margin-left: 6px;
+    padding: 0 7px;
+
+    border-radius: 12px;
+
+    background: #e5e7eb;
+    color: #475569;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.dataset-tab.active .tab-count {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+
+/* Isi tab */
+
+.dataset-tab-content {
+    display: none;
+}
+
+.dataset-tab-content.active {
+    display: block;
+}
+
+
+/* Informasi data */
+
+.dataset-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin: 15px 0;
+
+    padding: 12px 15px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 8px;
+
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+.dataset-info strong {
+    color: #1e293b;
+}
+/* =====================================================
+   DROPDOWN DATASET PENELITIAN
+   ===================================================== */
+
+.sidebar-dropdown {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Judul dropdown */
+
+.sidebar-dropdown-title {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 14px 30px;
+
+    color: inherit;
+
+    cursor: pointer;
+
+    list-style: none;
+
+    box-sizing: border-box;
+
+    user-select: none;
+}
+
+
+/* Menghilangkan marker bawaan */
+
+.sidebar-dropdown-title::-webkit-details-marker {
+    display: none;
+}
+
+.sidebar-dropdown-title::marker {
+    display: none;
+}
+
+
+/* Hover */
+
+.sidebar-dropdown-title:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+
+/* Jika dropdown sedang terbuka */
+
+.sidebar-dropdown[open]
+.sidebar-dropdown-title {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+
+/* Panah */
+
+.dropdown-arrow {
+    transition: transform 0.2s ease;
+}
+
+
+/* Putar panah */
+
+.sidebar-dropdown[open]
+.dropdown-arrow {
+    transform: rotate(180deg);
+}
+
+
+/* =====================================================
+   SUBMENU
+   ===================================================== */
+
+.sidebar-dropdown-menu {
+    width: 100%;
+}
+
+
+/* Link submenu */
+
+.sidebar-dropdown-menu a {
+    display: block;
+
+    padding: 12px 30px 12px 50px;
+
+    color: inherit;
+
+    text-decoration: none;
+
+    box-sizing: border-box;
+}
+
+
+/* Hover submenu */
+
+.sidebar-dropdown-menu a:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+
+/* Submenu aktif */
+
+.sidebar-dropdown-menu a.active {
+    background: rgba(255, 255, 255, 0.10);
+
+    font-weight: 600;
+}
+.dataset-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.dataset-info-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.dataset-info-text strong {
+    font-size: 16px;
+}
+
+.dataset-info-text span {
+    color: #666;
+    font-size: 14px;
+}
+
+#btnLatihModel {
+    white-space: nowrap;
+}
+/* Responsive */
+
+.training-panel {
+    margin-top: 20px;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.training-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.training-header h3 {
+    margin: 0 0 5px;
+    font-size: 18px;
+}
+
+.training-header span {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+
+/* Spinner */
+
+.training-spinner {
+    width: 30px;
+    height: 30px;
+
+    border: 3px solid #e5e7eb;
+    border-top: 3px solid #2563eb;
+
+    border-radius: 50%;
+
+    animation: trainingSpin 0.8s linear infinite;
+}
+
+/* Saat training selesai */
+.training-spinner.stopped {
+    animation: none !important;
+    transform: none !important;
+
+    border: 3px solid #22c55e;
+
+    position: relative;
+}
+
+/* Tanda centang */
+.training-spinner.stopped::after {
+    content: "✓";
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -55%);
+
+    color: #22c55e;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    line-height: 1;
+}
+
+@keyframes trainingSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* Progress */
+
+.training-progress-wrapper {
+    margin-bottom: 25px;
+}
+
+.training-progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+
+    font-size: 14px;
+}
+
+.training-progress {
+    width: 100%;
+    height: 10px;
+
+    background: #e5e7eb;
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+.training-progress-bar {
+    height: 100%;
+
+    background: #2563eb;
+
+    border-radius: 10px;
+
+    transition: width 0.5s ease;
+}
+
+
+/* Steps */
+
+.training-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.training-step {
+    display: flex;
+    align-items: center;
+
+    padding: 14px;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+
+    opacity: 0.5;
+
+    transition: all 0.3s ease;
+}
+
+.training-step.active {
+    opacity: 1;
+
+    border-color: #2563eb;
+
+    background: #f8faff;
+}
+
+.training-step.completed {
+    opacity: 1;
+
+    border-color: #16a34a;
+
+    background: #f0fdf4;
+}
+
+.step-icon {
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-right: 12px;
+
+    border-radius: 50%;
+
+    background: #e5e7eb;
+
+    font-weight: bold;
+}
+
+.training-step.active .step-icon {
+    background: #2563eb;
+    color: white;
+}
+
+.training-step.completed .step-icon {
+    background: #16a34a;
+    color: white;
+}
+
+.step-content {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.step-content strong {
+    font-size: 14px;
+}
+
+.step-content span {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 992px) {
+
+    .app {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width: 576px) {
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .content {
+        padding: 15px;
+    }
+
+    .topbar {
+        padding: 15px;
+    }
+
+    .dataset-toolbar,
+    .dataset-toolbar-group,
+    .dataset-import {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .dataset-file-picker,
+    .dataset-toolbar .btn,
+    .dataset-toolbar-group {
+        width: 100%;
+        max-width: none;
+    }
+}
+/* ==========================================================
+   EVALUATION PANEL
+   ========================================================== */
+
+.evaluation-panel {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+
+/* ==========================================================
+   LOADING AREA
+   ========================================================== */
+
+.evaluation-loading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+/* ==========================================================
+   SPINNER
+   ========================================================== */
+
+.evaluation-spinner {
+    width: 30px;
+    height: 30px;
+
+    flex-shrink: 0;
+
+    border: 3px solid #e5e7eb;
+    border-top: 3px solid #2563eb;
+
+    border-radius: 50%;
+
+    animation: evaluationSpin 0.8s linear infinite;
+}
+
+
+/* ==========================================================
+   SPINNER SELESAI
+   ========================================================== */
+
+.evaluation-spinner.stopped {
+    animation: none !important;
+    transform: none !important;
+
+    border: 3px solid #22c55e;
+
+    position: relative;
+}
+
+
+/* Tanda centang */
+
+.evaluation-spinner.stopped::after {
+    content: "✓";
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -55%);
+
+    color: #22c55e;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    line-height: 1;
+}
+
+
+@keyframes evaluationSpin {
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* ==========================================================
+   CONTENT
+   ========================================================== */
+
+.evaluation-loading-content {
+    flex: 1;
+}
+
+
+.evaluation-loading-content strong {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #1f2937;
+}
+
+
+/* ==========================================================
+   PROGRESS
+   ========================================================== */
+
+.evaluation-progress-wrapper {
+    width: 100%;
+    height: 8px;
+
+    background: #e5e7eb;
+
+    border-radius: 999px;
+
+    overflow: hidden;
+}
+
+
+.evaluation-progress-bar {
+    width: 0%;
+
+    height: 100%;
+
+    background: #2563eb;
+
+    border-radius: 999px;
+
+    transition: width 0.3s ease;
+}
+
+
+#evaluationPercent {
+    display: block;
+
+    margin-top: 5px;
+
+    font-size: 13px;
+
+    color: #64748b;
+
+    text-align: right;
+}
+
+
+/* ==========================================================
+   STEPS
+   ========================================================== */
+
+.evaluation-steps {
+    margin-top: 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+
+.evaluation-steps > div {
+    padding: 8px 10px;
+
+    color: #94a3b8;
+
+    font-size: 14px;
+
+    transition: 0.3s ease;
+}
+
+
+.evaluation-steps > div span {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 24px;
+    height: 24px;
+
+    margin-right: 8px;
+
+    border-radius: 50%;
+
+    background: #e5e7eb;
+
+    color: #64748b;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+
+/* STEP ACTIVE */
+
+.evaluation-steps > div.active {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+
+.evaluation-steps > div.active span {
+    background: #2563eb;
+    color: white;
+}
+
+
+/* STEP COMPLETED */
+
+.evaluation-steps > div.completed {
+    color: #16a34a;
+}
+
+
+.evaluation-steps > div.completed span {
+    background: #22c55e;
+    color: white;
+}
+/* ================================
+   BUTTON DETAIL TRAINING
+================================ */
+
+.training-detail-button {
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid #e5e7eb;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    animation: detailButtonShow 0.45s ease;
+}
+
+
+/* Tombol */
+
+.training-detail-button .btn-primary {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-width: 245px;
+    padding: 12px 22px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #1d4ed8
+    );
+
+    color: #ffffff;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 4px 10px rgba(37, 99, 235, 0.20);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+/* Icon sebelum teks */
+
+.training-detail-button .btn-primary::before {
+    content: "↗";
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 22px;
+    height: 22px;
+
+    border-radius: 6px;
+
+    background: rgba(255, 255, 255, 0.16);
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: transform 0.2s ease;
+}
+
+
+/* Hover */
+
+.training-detail-button .btn-primary:hover {
+    background: linear-gradient(
+        135deg,
+        #1d4ed8,
+        #1e40af
+    );
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 7px 18px rgba(37, 99, 235, 0.30);
+}
+
+
+/* Icon ikut bergerak */
+
+.training-detail-button .btn-primary:hover::before {
+    transform: translate(2px, -2px);
+}
+
+
+/* Saat diklik */
+
+.training-detail-button .btn-primary:active {
+    transform: translateY(0);
+
+    box-shadow:
+        0 3px 8px rgba(37, 99, 235, 0.20);
+}
+
+
+/* Animasi ketika tombol muncul */
+
+@keyframes detailButtonShow {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.btn-delete {
+    display: inline-block;
+    padding: 7px 12px;
+    background: #dc2626;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.btn-delete:hover {
+    background: #b91c1c;
+}
+
+/* =========================================================
+   FORM PENILAIAN DRIVER
+   CSS KHUSUS FORM
+   ========================================================= */
+
+.driver-form {
+    width: 100%;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =========================================================
+   SECTION
+   ========================================================= */
+
+.driver-form .form-section {
+    margin-bottom: 28px;
+}
+
+.driver-form .form-section:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   JUDUL SECTION
+   ========================================================= */
+
+.driver-form .section-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.driver-form .section-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+    background: #f1f5f9;
+
+    font-size: 23px;
+    flex-shrink: 0;
+}
+
+.driver-form .section-title h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.driver-form .section-title p {
+    margin: 5px 0 0;
+    font-size: 13px;
+    color: #64748b;
+}
+
+
+/* =========================================================
+   DATA DRIVER
+   ========================================================= */
+
+.driver-form .driver-box {
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #f8fafc;
+}
+
+
+/* =========================================================
+   FORM GROUP
+   ========================================================= */
+
+.driver-form .form-group {
+    width: 100%;
+}
+
+.driver-form .form-group label {
+    display: block;
+    margin-bottom: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.driver-form .required {
+    color: #ef4444;
+    margin-left: 3px;
+}
+
+
+/* =========================================================
+   INPUT & SELECT
+   ========================================================= */
+
+.driver-form input[type="text"],
+.driver-form select {
+    width: 100%;
+    height: 46px;
+
+    padding: 0 14px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: #334155;
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.driver-form input[type="text"]::placeholder {
+    color: #94a3b8;
+}
+
+.driver-form input[type="text"]:focus,
+.driver-form select:focus {
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.10);
+
+    background: #ffffff;
+}
+
+.driver-form select {
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   SKALA PENILAIAN
+   ========================================================= */
+
+.driver-form .scale-info {
+    padding: 20px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+
+    background: #f8fafc;
+}
+
+.driver-form .scale-info-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-bottom: 15px;
+
+    font-size: 15px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.driver-form .scale-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+}
+
+.driver-form .scale-item {
+    min-height: 62px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+
+    padding: 10px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+
+    background: #ffffff;
+
+    text-align: center;
+
+    font-size: 12px;
+    color: #64748b;
+}
+
+.driver-form .scale-item strong {
+    font-size: 18px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+
+/* =========================================================
+   QUESTION GRID
+   ========================================================= */
+
+.driver-form .question-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+
+/* =========================================================
+   QUESTION CARD
+   ========================================================= */
+
+.driver-form .question-grid .form-group {
+    padding: 18px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+.driver-form .question-grid .form-group:hover {
+    border-color: #cbd5e1;
+
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.05);
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   BUTTON
+   ========================================================= */
+
+.driver-form .submit-area {
+    margin-top: 10px;
+
+    padding-top: 25px;
+
+    border-top: 1px solid #e2e8f0;
+
+    text-align: center;
+}
+
+.driver-form .submit-description {
+    margin: 0 0 15px;
+
+    font-size: 13px;
+    line-height: 1.6;
+
+    color: #64748b;
+}
+
+.driver-form .submit-area button {
+    min-width: 220px;
+    height: 48px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 0 25px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #2563eb;
+
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.driver-form .submit-area button:hover {
+    background: #1d4ed8;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 6px 15px rgba(37, 99, 235, 0.20);
+}
+
+.driver-form .submit-area button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   RESPONSIVE - TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .driver-form {
+        padding: 24px;
+    }
+
+    .driver-form .question-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .driver-form .scale-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .driver-form {
+        padding: 18px;
+        border-radius: 12px;
+    }
+
+    .driver-form .section-title {
+        gap: 12px;
+    }
+
+    .driver-form .section-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 20px;
+    }
+
+    .driver-form .section-title h2 {
+        font-size: 17px;
+    }
+
+    .driver-form .section-title p {
+        font-size: 12px;
+    }
+
+    .driver-form .driver-box {
+        padding: 16px;
+    }
+
+    .driver-form .question-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .driver-form .scale-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .driver-form .scale-item:last-child {
+        grid-column: span 2;
+    }
+
+    .driver-form .submit-area button {
+        width: 100%;
+        min-width: 0;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE KECIL
+   ========================================================= */
+
+@media (max-width: 400px) {
+
+    .driver-form {
+        padding: 14px;
+    }
+
+    .driver-form .scale-list {
+        grid-template-columns: 1fr;
+    }
+
+    .driver-form .scale-item:last-child {
+        grid-column: auto;
+    }
+
+}
+/* =========================================================
+   HEADER TABEL
+   ========================================================= */
+
+.table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+
+/* =========================================================
+   TOMBOL TAMBAH DATA
+   ========================================================= */
+
+.btn-tambah-data {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px 18px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #2563eb;
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.btn-tambah-data:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   TOMBOL FORM
+   ========================================================= */
+
+.driver-form .submit-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+
+/* =========================================================
+   TOMBOL BATAL
+   ========================================================= */
+
+.driver-form .btn-batal {
+    min-width: 120px;
+    height: 48px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    padding: 0 20px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+
+    background: #ffffff;
+    color: #475569;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.driver-form .btn-batal:hover {
+    background: #f8fafc;
+    border-color: #94a3b8;
+}
+
+
+/* =========================================================
+   TOMBOL KLASIFIKASI
+   ========================================================= */
+
+.driver-form .btn-klasifikasi {
+    min-width: 220px;
+    height: 48px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 0 25px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #2563eb;
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.driver-form .btn-klasifikasi:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .table-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn-tambah-data {
+        width: 100%;
+    }
+
+    .driver-form .submit-buttons {
+        flex-direction: column;
+    }
+
+    .driver-form .btn-batal,
+    .driver-form .btn-klasifikasi {
+        width: 100%;
+    }
+
+}

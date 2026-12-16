@@ -1,0 +1,241 @@
+==================================================
+       RANDOM FOREST - PELATIHAN MODEL
+==================================================
+
+Konfigurasi penelitian:
+  Total dataset : 500 data
+  Data training : 400 data
+  Data testing  : 100 data
+  Jumlah fitur  : 9
+  Jumlah pohon  : 100
+  Criterion     : gini
+  Bootstrap     : True
+  Random State  : 42
+
+--------------------------------------------------
+[1] MENGHUBUNGKAN DATABASE
+--------------------------------------------------
+Menghubungkan ke database...
+[OK] Database berhasil terhubung
+
+--------------------------------------------------
+[2] MEMBACA DATASET
+--------------------------------------------------
+Tabel : tbl_kuesioner
+Total data ditemukan : 500
+[OK] 500 data digunakan.
+
+--------------------------------------------------
+[3] MENYIAPKAN DATASET
+--------------------------------------------------
+Jumlah data : 500
+Jumlah fitur: 9
+Data X dan Y berhasil disiapkan.
+
+--------------------------------------------------
+[4] FITUR YANG DIGUNAKAN
+--------------------------------------------------
+01. kondisi_driver
+02. ketepatan_waktu
+03. sikap_driver
+04. kenyamanan_berkendara
+05. komunikasi
+06. harga
+07. keamanan_berkendara
+08. aturan_berkendara
+09. kondisi_kendaraan
+
+--------------------------------------------------
+[5] DISTRIBUSI LABEL
+--------------------------------------------------
+Baik            : 222 data
+Cukup Baik      : 151 data
+Kurang Baik     : 127 data
+
+--------------------------------------------------
+[6] MEMBACA PEMBAGIAN DATASET
+--------------------------------------------------
+Membaca test_ids.json...
+[OK] 100 ID data testing ditemukan.
+
+Total dataset : 500 data
+Data training : 400 data
+Data testing  : 100 data
+Rasio         : 80% : 20%
+Pembagian     : Berdasarkan ID
+Random State  : 42
+
+[OK] Pembagian dataset berhasil.
+Data training : 400 data
+Data testing  : 100 data
+Data testing tidak digunakan dalam training.
+
+--------------------------------------------------
+[7] KONFIGURASI RANDOM FOREST
+--------------------------------------------------
+n_estimators : 100
+criterion    : gini
+bootstrap    : True
+random_state : 42
+warm_start   : True
+
+--------------------------------------------------
+[8] PROSES PELATIHAN RANDOM FOREST
+--------------------------------------------------
+
+Data yang digunakan:
+400 data training
+9 fitur
+3 kelas
+100 Decision Tree
+
+Mulai membangun Random Forest...
+
+Tree 001/100 | Progress:   1.00%
+Tree 002/100 | Progress:   2.00%
+Tree 003/100 | Progress:   3.00%
+Tree 004/100 | Progress:   4.00%
+Tree 005/100 | Progress:   5.00%
+Tree 006/100 | Progress:   6.00%
+Tree 007/100 | Progress:   7.00%
+Tree 008/100 | Progress:   8.00%
+Tree 009/100 | Progress:   9.00%
+Tree 010/100 | Progress:  10.00%
+Tree 011/100 | Progress:  11.00%
+Tree 012/100 | Progress:  12.00%
+Tree 013/100 | Progress:  13.00%
+Tree 014/100 | Progress:  14.00%
+Tree 015/100 | Progress:  15.00%
+Tree 016/100 | Progress:  16.00%
+Tree 017/100 | Progress:  17.00%
+Tree 018/100 | Progress:  18.00%
+Tree 019/100 | Progress:  19.00%
+Tree 020/100 | Progress:  20.00%
+Tree 021/100 | Progress:  21.00%
+Tree 022/100 | Progress:  22.00%
+Tree 023/100 | Progress:  23.00%
+Tree 024/100 | Progress:  24.00%
+Tree 025/100 | Progress:  25.00%
+Tree 026/100 | Progress:  26.00%
+Tree 027/100 | Progress:  27.00%
+Tree 028/100 | Progress:  28.00%
+Tree 029/100 | Progress:  29.00%
+Tree 030/100 | Progress:  30.00%
+Tree 031/100 | Progress:  31.00%
+Tree 032/100 | Progress:  32.00%
+Tree 033/100 | Progress:  33.00%
+Tree 034/100 | Progress:  34.00%
+Tree 035/100 | Progress:  35.00%
+Tree 036/100 | Progress:  36.00%
+Tree 037/100 | Progress:  37.00%
+Tree 038/100 | Progress:  38.00%
+Tree 039/100 | Progress:  39.00%
+Tree 040/100 | Progress:  40.00%
+Tree 041/100 | Progress:  41.00%
+Tree 042/100 | Progress:  42.00%
+Tree 043/100 | Progress:  43.00%
+Tree 044/100 | Progress:  44.00%
+Tree 045/100 | Progress:  45.00%
+Tree 046/100 | Progress:  46.00%
+Tree 047/100 | Progress:  47.00%
+Tree 048/100 | Progress:  48.00%
+Tree 049/100 | Progress:  49.00%
+Tree 050/100 | Progress:  50.00%
+Tree 051/100 | Progress:  51.00%
+Tree 052/100 | Progress:  52.00%
+Tree 053/100 | Progress:  53.00%
+Tree 054/100 | Progress:  54.00%
+Tree 055/100 | Progress:  55.00%
+Tree 056/100 | Progress:  56.00%
+Tree 057/100 | Progress:  57.00%
+Tree 058/100 | Progress:  58.00%
+Tree 059/100 | Progress:  59.00%
+Tree 060/100 | Progress:  60.00%
+Tree 061/100 | Progress:  61.00%
+Tree 062/100 | Progress:  62.00%
+Tree 063/100 | Progress:  63.00%
+Tree 064/100 | Progress:  64.00%
+Tree 065/100 | Progress:  65.00%
+Tree 066/100 | Progress:  66.00%
+Tree 067/100 | Progress:  67.00%
+Tree 068/100 | Progress:  68.00%
+Tree 069/100 | Progress:  69.00%
+Tree 070/100 | Progress:  70.00%
+Tree 071/100 | Progress:  71.00%
+Tree 072/100 | Progress:  72.00%
+Tree 073/100 | Progress:  73.00%
+Tree 074/100 | Progress:  74.00%
+Tree 075/100 | Progress:  75.00%
+Tree 076/100 | Progress:  76.00%
+Tree 077/100 | Progress:  77.00%
+Tree 078/100 | Progress:  78.00%
+Tree 079/100 | Progress:  79.00%
+Tree 080/100 | Progress:  80.00%
+Tree 081/100 | Progress:  81.00%
+Tree 082/100 | Progress:  82.00%
+Tree 083/100 | Progress:  83.00%
+Tree 084/100 | Progress:  84.00%
+Tree 085/100 | Progress:  85.00%
+Tree 086/100 | Progress:  86.00%
+Tree 087/100 | Progress:  87.00%
+Tree 088/100 | Progress:  88.00%
+Tree 089/100 | Progress:  89.00%
+Tree 090/100 | Progress:  90.00%
+Tree 091/100 | Progress:  91.00%
+Tree 092/100 | Progress:  92.00%
+Tree 093/100 | Progress:  93.00%
+Tree 094/100 | Progress:  94.00%
+Tree 095/100 | Progress:  95.00%
+Tree 096/100 | Progress:  96.00%
+Tree 097/100 | Progress:  97.00%
+Tree 098/100 | Progress:  98.00%
+Tree 099/100 | Progress:  99.00%
+Tree 100/100 | Progress: 100.00%
+
+[OK] 100 Decision Tree berhasil dibangun.
+[OK] Pelatihan Random Forest selesai.
+
+--------------------------------------------------
+[9] INFORMASI MODEL
+--------------------------------------------------
+Jumlah pohon  : 100
+Jumlah fitur  : 9
+Data training : 400
+Data testing  : 100
+
+Catatan:
+100 data testing TIDAK diprediksi.
+Data testing hanya disimpan berdasarkan ID.
+Evaluasi dilakukan oleh evaluate_model.py.
+
+--------------------------------------------------
+[10] MENYIMPAN MODEL
+--------------------------------------------------
+Menyimpan random_forest_model.pkl...
+[OK] Model berhasil disimpan.
+File model:
+C:\xampp\htdocs\ojek_mahasiswa\admin\python\random_forest_model.pkl
+
+==================================================
+          PELATIHAN RANDOM FOREST SELESAI
+==================================================
+
+RINGKASAN TRAINING
+  Total dataset     : 500 data
+  Data training     : 400 data
+  Data testing      : 100 data
+  Jumlah fitur      : 9
+  Jumlah pohon      : 100
+  Criterion         : gini
+  Bootstrap         : True
+  Random State      : 42
+  Model             : random_forest_model.pkl
+  Data testing ID   : test_ids.json
+
+Progress training  : 100%
+
+Evaluasi BELUM dilakukan.
+Tidak ada prediksi terhadap 100 data testing.
+100 data testing disimpan untuk proses evaluasi.
+
+==================================================

@@ -1,0 +1,267 @@
+==================================================
+       RANDOM FOREST - EVALUASI MODEL
+==================================================
+
+[1] Konfigurasi evaluasi
+    Total dataset     : 500 data
+    Data training     : 400 data
+    Data testing      : 100 data
+    Penentuan testing : Berdasarkan ID
+    File ID testing   : C:\xampp\htdocs\ojek_mahasiswa\admin\python\test_ids.json
+
+[2] Memeriksa model Random Forest...
+    [OK] Model berhasil dimuat.
+    File : C:\xampp\htdocs\ojek_mahasiswa\admin\python\random_forest_model.pkl
+
+[3] Membaca daftar ID data testing...
+    Jumlah ID ditemukan : 100
+
+    Daftar ID data testing:
+    1502, 1517, 1523, 1528, 1530, 1542, 1544, 1548, 1555, 1558, 1569, 1570, 1577, 1582, 1584, 1587, 1589, 1601, 1607, 1609, 1610, 1612, 1613, 1623, 1625, 1629, 1630, 1634, 1636, 1638, 1643, 1644, 1646, 1652, 1654, 1657, 1658, 1667, 1673, 1683, 1686, 1691, 1695, 1699, 1708, 1710, 1715, 1723, 1730, 1732, 1743, 1751, 1757, 1762, 1768, 1778, 1783, 1789, 1790, 1796, 1798, 1800, 1805, 1809, 1811, 1825, 1829, 1831, 1855, 1856, 1858, 1861, 1873, 1877, 1882, 1885, 1887, 1899, 1900, 1902, 1905, 1906, 1909, 1913, 1917, 1933, 1938, 1942, 1947, 1950, 1961, 1962, 1964, 1968, 1972, 1976, 1977, 1982, 1983, 1984
+
+[4] Menghubungkan ke database...
+    [OK] Berhasil terhubung ke database.
+
+[5] Mengambil data testing berdasarkan ID...
+    Data berhasil diambil : 100 data
+
+[6] Menyiapkan data pengujian...
+    Jumlah data  : 100
+    Jumlah fitur : 9
+
+[7] Menentukan Ground Truth...
+    Ground Truth berasal dari kolom 'label'
+    pada tbl_kuesioner berdasarkan ID testing.
+
+    Distribusi Ground Truth:
+      Baik            :  42 data ( 42.00%)
+      Cukup Baik      :  29 data ( 29.00%)
+      Kurang Baik     :  29 data ( 29.00%)
+
+    [OK] Grafik distribusi berhasil dibuat:
+    C:\xampp\htdocs\ojek_mahasiswa\admin\python\grafik_distribusi_ground_truth.png
+
+[8] Melakukan prediksi terhadap 100 data testing...
+
+    Distribusi Hasil Klasifikasi:
+      Baik            :  42 data ( 42.00%)
+      Cukup Baik      :  30 data ( 30.00%)
+      Kurang Baik     :  28 data ( 28.00%)
+
+    [OK] Grafik distribusi hasil klasifikasi berhasil dibuat:
+    C:\xampp\htdocs\ojek_mahasiswa\admin\python\grafik_distribusi_hasil_klasifikasi.png
+    [OK] Prediksi selesai.
+
+[8A] Menyimpan hasil prediksi ke database...
+    Hasil prediksi lama dibersihkan untuk 100 data.
+    [OK] 100 hasil prediksi berhasil disimpan.
+    [OK] Tabel: tbl_hasil_klasifikasi
+
+[9] Hasil prediksi data testing:
+
+------------------------------------------------------------------------------------------
+ID      Nama Driver                   Ground Truth        Prediksi
+------------------------------------------------------------------------------------------
+1502    Sarah                         Cukup Baik          Cukup Baik
+1517    Farida Hanum Nasution         Baik                Baik
+1523    Rei                           Baik                Baik
+1528    Anggina Siregar               Cukup Baik          Cukup Baik
+1530    Wanda Febilia Panjaitan       Cukup Baik          Cukup Baik
+1542    Syahyana Iswari               Cukup Baik          Cukup Baik
+1544    Lailil Qasos                  Baik                Baik
+1548    Muhammad Rizki Al Gadri       Baik                Baik
+1555    Ade irma Y                    Baik                Baik
+1558    Yordan                        Cukup Baik          Cukup Baik
+1569    Aisyah Putri Andriani Sirega..Baik                Baik
+1570    Nahdah                        Baik                Baik
+1577    Abil                          Baik                Baik
+1582    dhea                          Baik                Baik
+1584    Mikel                         Kurang Baik         Cukup Baik
+1587    Adila Nur Alvi Sahrin         Baik                Baik
+1589    Yani                          Baik                Baik
+1601    Putri nabila putri            Baik                Baik
+1607    Wanda                         Baik                Baik
+1609    Alfin Rahman                  Baik                Baik
+1610    caca                          Baik                Baik
+1612    fahmi                         Baik                Baik
+1613    Wanda Aprilia Hasibuan        Cukup Baik          Cukup Baik
+1623    Agil Juanda                   Cukup Baik          Cukup Baik
+1625    Eri Fazriah Tambunan          Baik                Baik
+1629    Salwa Ramadhani               Cukup Baik          Cukup Baik
+1630    Mutiara Rizky Sya'bani        Kurang Baik         Kurang Baik
+1634    Rizki Dian Pratama            Baik                Baik
+1636    Zahara Riauna                 Kurang Baik         Kurang Baik
+1638    Gebby aviva zakky             Cukup Baik          Cukup Baik
+1643    Alayda Zaielamy putri         Baik                Baik
+1644    Ivan Tomu Pandapotan.S        Cukup Baik          Cukup Baik
+1646    T. Muhammad Daffa Rihayat     Baik                Baik
+1652    Hafidal musfira               Baik                Baik
+1654    Fitri                         Kurang Baik         Kurang Baik
+1657    Muhammad Fikri Akbar          Kurang Baik         Kurang Baik
+1658    Muhammad Zuhdi                Baik                Baik
+1667    Ulfa Nadia                    Baik                Baik
+1673    Fitri Rahmadani               Baik                Baik
+1683    Arief                         Cukup Baik          Cukup Baik
+1686    Shintia                       Cukup Baik          Cukup Baik
+1691    Rizka Hilmi Putri             Baik                Baik
+1695    Cardiva Juanda Pramudia Hsb   Cukup Baik          Cukup Baik
+1699    Ema Safwani                   Kurang Baik         Kurang Baik
+1708    Nazila Rahmani                Kurang Baik         Kurang Baik
+1710    Hermalia Syahfira             Cukup Baik          Cukup Baik
+1715    Vera Malinda Zk               Baik                Baik
+1723    Yuliana                       Kurang Baik         Kurang Baik
+1730    Gusria Fenda                  Baik                Baik
+1732    Siti Hasnah                   Kurang Baik         Kurang Baik
+1743    MUHAMMAD IZZULHAQ AKBAR       Cukup Baik          Cukup Baik
+1751    Lidaini Magfirah              Baik                Baik
+1757    Veni Aulia Sari               Baik                Baik
+1762    cut pransiska yohanna         Kurang Baik         Kurang Baik
+1768    ZULFA SALSABILA               Kurang Baik         Kurang Baik
+1778    Al Fathir Farhat              Baik                Baik
+1783    Indah Maharani                Kurang Baik         Kurang Baik
+1789    Luqman Alfaqih                Kurang Baik         Kurang Baik
+1790    Muhammad Hidayat Putra        Baik                Baik
+1796    Raisha Uswana                 Baik                Baik
+1798    Siti Wahyuni                  Kurang Baik         Kurang Baik
+1800    RIZKY DIRYAN MARGOLANG        Cukup Baik          Cukup Baik
+1805    Hikma Mei Lisa                Baik                Baik
+1809    NURAENA                       Cukup Baik          Cukup Baik
+1811    Syahyana Iswari               Baik                Baik
+1825    Sarifudin                     Kurang Baik         Kurang Baik
+1829    SYAQINAH BEBY LIWANI          Baik                Baik
+1831    DINDA KARUNIA PUTRI           Kurang Baik         Kurang Baik
+1855    Nabila                        Kurang Baik         Kurang Baik
+1856    Zahrani Ulzannah Br.Sinaga    Baik                Baik
+1858    Cut Tiara Ananda              Kurang Baik         Kurang Baik
+1861    Muhammad Rio Rezky            Kurang Baik         Kurang Baik
+1873    EIZU SATRIA LUBIS             Kurang Baik         Kurang Baik
+1877    ISNAINI                       Baik                Baik
+1882    SALMA KHARIDA                 Kurang Baik         Kurang Baik
+1885    Munawir                       Kurang Baik         Kurang Baik
+1887    Faradila azwa                 Cukup Baik          Cukup Baik
+1899    M Luthfi Baheram              Cukup Baik          Cukup Baik
+1900    Zuratun Nafisa                Kurang Baik         Kurang Baik
+1902    RAHMAWATI                     Cukup Baik          Cukup Baik
+1905    MUSLIMATUL MAGFIRAH           Cukup Baik          Cukup Baik
+1906    Nurhaliza                     Kurang Baik         Kurang Baik
+1909    Baharuddin Ali Tanjung        Kurang Baik         Kurang Baik
+1913    Ayu Devi Syaqila              Baik                Baik
+1917    Nurhaini Ginting              Cukup Baik          Cukup Baik
+1933    AZRI ANDRIANSYAH              Kurang Baik         Kurang Baik
+1938    Syahri Rachmayana             Cukup Baik          Cukup Baik
+1942    Addiya Cahya Jiwane           Kurang Baik         Kurang Baik
+1947    M.ISRA BAHREIZI MATONDANG     Cukup Baik          Cukup Baik
+1950    Aderi Azriah Pane             Cukup Baik          Cukup Baik
+1961    Chindy Hany                   Baik                Baik
+1962    Desy Al Fitryanti             Cukup Baik          Cukup Baik
+1964    Dalila Karimah Siregar        Baik                Baik
+1968    Khairul Fahmi Ritonga         Cukup Baik          Cukup Baik
+1972    WIDIA ASTUTI                  Kurang Baik         Kurang Baik
+1976    Putri Syarfati                Baik                Baik
+1977    Julia Amanda                  Cukup Baik          Cukup Baik
+1982    Marsa Hafidh Hidayat          Baik                Baik
+1983    HAFIIZH                       Cukup Baik          Cukup Baik
+1984    Shabariah                     Kurang Baik         Kurang Baik
+------------------------------------------------------------------------------------------
+
+[10] Hasil prediksi
+    Prediksi benar : 99 data
+    Prediksi salah : 1 data
+
+[11] Menghitung Accuracy...
+    Accuracy : 99.00%
+
+[12] Menghitung Precision...
+    Precision : 99.03%
+
+[13] Menghitung Recall...
+    Recall : 99.00%
+
+[14] Menghitung F1-Score...
+    F1-Score : 99.00%
+
+[15] Membentuk Confusion Matrix...
+
+    [OK] Grafik Confusion Matrix berhasil dibuat:
+    C:\xampp\htdocs\ojek_mahasiswa\admin\python\grafik_confusion_matrix.png
+
+==================================================
+              CONFUSION MATRIX
+==================================================
+
+                 PREDIKSI
+AKTUAL                  Baik     Cukup Baik     Kurang Baik
+-----------------------------------------------------------
+Baik                      42              0               0
+Cukup Baik                 0             29               0
+Kurang Baik                0              1              28
+-----------------------------------------------------------
+
+[16] Menghitung TP, TN, FP, dan FN...
+    True Positive  : 99
+    True Negative  : 199
+    False Positive : 1
+    False Negative : 1
+
+[17] Membentuk Classification Report...
+
+CLASSIFICATION REPORT
+
+              precision    recall  f1-score   support
+
+        Baik       1.00      1.00      1.00        42
+  Cukup Baik       0.97      1.00      0.98        29
+ Kurang Baik       1.00      0.97      0.98        29
+
+    accuracy                           0.99       100
+   macro avg       0.99      0.99      0.99       100
+weighted avg       0.99      0.99      0.99       100
+
+
+==================================================
+              HASIL EVALUASI MODEL
+==================================================
+
+Accuracy       : 99.00%
+Precision      : 99.03%
+Recall         : 99.00%
+F1-Score       : 99.00%
+
+Data Training  : 400
+Data Testing   : 100
+
+True Positive  : 99
+True Negative  : 199
+False Positive : 1
+False Negative : 1
+
+[19] Menyimpan hasil evaluasi ke database...
+    [OK] Hasil evaluasi berhasil disimpan.
+    ID evaluasi : 76
+
+==================================================
+             EVALUASI SELESAI
+==================================================
+
+Ringkasan:
+  Total dataset : 500 data
+  Data training : 400 data
+  Data testing  : 100 data
+  Prediksi benar: 99 data
+  Prediksi salah: 1 data
+
+  Accuracy      : 99.00%
+  Precision     : 99.03%
+  Recall        : 99.00%
+  F1-Score      : 99.00%
+
+ID testing berasal dari:
+  C:\xampp\htdocs\ojek_mahasiswa\admin\python\test_ids.json
+
+Hasil prediksi data testing telah disimpan ke:
+  tbl_hasil_klasifikasi
+
+Hasil evaluasi model telah disimpan ke:
+  tbl_evaluasi_model
+
+==================================================
