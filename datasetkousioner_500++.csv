@@ -1,0 +1,501 @@
+nama_driver,kondisi_driver,ketepatan_waktu,sikap_driver,kenyamanan_berkendara,komunikasi,harga,keamanan_berkendara,aturan_berkendara,kondisi_kendaraan,label
+Zakiah,4,4,4,4,4,4,4,4,4,Baik
+Sarah,3,3,3,3,3,5,3,3,3,Cukup Baik
+Ael,3,4,3,4,3,5,4,4,4,Cukup Baik
+Alika bangun,5,5,4,4,4,4,3,4,4,Baik
+Muhammad Rizki,5,5,4,4,4,3,5,5,5,Baik
+Ahyal Fata,4,3,4,5,4,4,4,5,5,Baik
+Muhammad Arif Hidayat,5,5,4,3,3,5,4,5,5,Baik
+Cut Zahara,3,4,3,5,4,4,4,3,5,Cukup Baik
+Aza Nisrina,5,3,5,4,3,3,4,5,5,Baik
+Riva Bahari,4,3,3,5,3,4,5,4,4,Cukup Baik
+Helti Panjaitan,5,5,5,4,5,4,5,4,4,Baik
+Samuel sarumaha,4,4,4,5,4,3,4,4,5,Baik
+nisa,5,5,5,5,5,5,5,5,5,Baik
+Toyba Hasibuan,4,4,4,4,4,4,4,4,4,Baik
+Farida Hanum Nasution,5,5,5,5,5,5,5,5,5,Baik
+MUHARIL,5,5,5,5,5,5,5,5,5,Baik
+Farida Hanum Nasution,5,5,5,5,5,5,5,5,5,Baik
+Dezy Velmori Wahidah,5,5,5,5,5,5,5,5,5,Baik
+dery Hartawan,5,5,5,5,5,4,5,5,5,Baik
+Adinda syahfitri,5,5,5,5,5,5,5,5,5,Baik
+TRYAN HABIB MAHARDIKA,5,5,5,5,5,5,5,5,5,Baik
+Safrizal,4,4,5,4,4,4,4,4,4,Baik
+Rei,5,5,5,5,5,5,5,5,5,Baik
+Nabita Naqiya,5,4,5,4,4,4,5,5,5,Baik
+RONALDO SITANGGANG,5,5,5,5,5,5,5,5,5,Baik
+Davina Elfasya,3,4,4,3,4,4,4,4,5,Cukup Baik
+Hasanul Mukminin,5,4,4,4,4,4,3,3,5,Baik
+Anggina Siregar,3,3,4,4,4,4,4,4,5,Cukup Baik
+Fauzan Ihsan,4,2,4,3,4,5,3,3,4,Cukup Baik
+Wanda Febilia Panjaitan,4,3,3,3,3,5,4,3,2,Cukup Baik
+M.Mirza,5,5,5,5,5,5,5,5,5,Baik
+Dhyan,4,4,5,4,5,4,4,4,5,Baik
+Rahmat,4,4,4,4,4,4,4,4,4,Baik
+rahmat azhari,5,4,3,4,4,3,4,3,4,Cukup Baik
+Zahrul Laina,5,5,5,5,5,5,5,5,5,Baik
+Fia,4,4,4,4,4,4,4,4,4,Baik
+Michelle,4,3,4,4,4,3,4,4,4,Cukup Baik
+Aldian,5,4,4,5,4,5,4,4,4,Baik
+Eva Yanti,4,5,5,4,4,4,4,5,4,Baik
+Okta Violanda,5,5,5,5,5,5,5,5,5,Baik
+Ichtiara fhadila,5,5,5,5,5,4,4,5,5,Baik
+Syahyana Iswari,5,4,4,4,3,4,4,3,4,Cukup Baik
+Aisah,4,4,4,4,4,4,4,4,4,Baik
+Lailil Qasos,5,5,5,5,5,5,5,5,5,Baik
+Fatiya,5,5,5,4,5,5,5,5,4,Baik
+Cut Novita,5,4,4,4,4,4,5,4,4,Baik
+Septia Maulina,5,5,5,5,5,5,5,5,5,Baik
+Muhammad Rizki Al Gadri,5,5,5,5,5,4,5,5,5,Baik
+Septia Maulina,5,5,5,5,5,5,5,5,5,Baik
+Sarah Bunga Lestari Sihombing,5,5,5,5,5,5,5,5,5,Baik
+Pitaloka ,5,5,5,5,5,5,5,5,5,Baik
+Pabllo Alexander Youngma,4,4,5,5,5,5,5,5,5,Baik
+Rangga Dwi Khairullah,4,4,5,4,5,5,3,3,5,Baik
+Nurfa Yorinda Rahmah,5,4,4,3,4,5,3,3,4,Cukup Baik
+Ade irma Y,5,5,5,4,5,4,3,4,5,Baik
+Naufal Syahputra Adha,5,5,5,5,5,5,5,5,5,Baik
+Dini,4,4,5,5,4,4,4,4,5,Baik
+Yordan,4,4,5,4,3,3,3,3,4,Cukup Baik
+Wahdini Marleta,5,5,5,5,5,5,5,5,5,Baik
+Lira,5,4,4,4,4,4,4,4,5,Baik
+Faza reihan,5,5,5,5,5,4,4,4,5,Baik
+Juli rahmah,4,4,4,4,4,4,4,4,4,Baik
+Khairiyah Sahri Azram ,4,4,4,4,4,4,4,4,4,Baik
+Aura Miranti Saragih,4,4,4,4,4,4,4,4,4,Baik
+rita zahara putri,4,3,4,4,4,5,4,3,4,Cukup Baik
+Syifaul,4,3,4,4,4,3,3,5,5,Cukup Baik
+Putra,5,5,5,5,5,5,5,5,5,Baik
+Sukma Mila Dimayanti,4,5,5,5,5,5,5,5,5,Baik
+Aisyah Putri Andriani Siregar,4,5,4,4,5,5,4,5,5,Baik
+Nahdah,4,5,5,4,5,5,5,5,5,Baik
+Surya Anjani Limbong,4,4,4,4,4,4,4,4,4,Baik
+ayu,4,4,4,4,4,4,4,4,4,Baik
+Hamba Allah,4,4,4,4,4,4,4,4,4,Baik
+Dhani,4,4,4,4,4,4,4,4,4,Baik
+dina,4,4,4,4,4,3,4,4,4,Cukup Baik
+Miftah An Najah Br Nasution,5,5,5,5,5,5,5,5,5,Baik
+Abil,5,4,5,4,4,3,4,3,5,Baik
+Sity Choirun Nisa,4,4,4,4,4,3,4,4,4,Cukup Baik
+Ferdy Ariansyah,5,5,5,5,5,5,5,5,5,Baik
+rian,5,5,5,5,5,5,5,5,5,Baik
+Rahmayani,5,5,5,5,5,5,5,5,5,Baik
+dhea,4,4,5,4,5,4,4,4,4,Baik
+Aulia Putri,5,5,5,4,4,4,4,4,4,Baik
+Mikel,4,3,1,3,2,3,3,3,4,Kurang Baik
+Ira,3,4,4,3,4,3,4,4,5,Cukup Baik
+Nur Jannah Br Harahap,5,5,5,5,5,5,5,5,5,Baik
+Adila Nur Alvi Sahrin,5,5,5,5,5,5,5,5,5,Baik
+Nur Elisna,5,5,4,4,5,5,4,4,4,Baik
+Yani,4,4,4,4,4,4,4,4,4,Baik
+Suhaila,5,5,5,5,5,5,5,5,5,Baik
+Dito Kurnia,5,4,4,4,4,4,5,5,5,Baik
+TRIA PUTRA SETIAWAN,5,4,5,5,5,4,5,5,5,Baik
+Keey,5,5,5,5,5,5,5,5,5,Baik
+Mhd Duwi Putra,5,5,5,5,5,5,4,4,5,Baik
+Atma Almirah,5,4,5,4,5,4,4,4,5,Baik
+Mutia Rani,5,5,5,5,5,5,5,5,5,Baik
+Siti Haiza Aulia,5,4,5,4,4,5,5,4,5,Baik
+Zaraa,4,3,3,3,4,3,3,3,3,Cukup Baik
+Azzahra Muthia,5,4,5,4,4,4,4,4,5,Baik
+annisa,4,5,4,5,4,4,3,4,4,Baik
+Putri nabila putri,5,4,4,4,4,4,4,4,3,Baik
+tata,5,5,4,5,5,4,4,5,4,Baik
+Nur,4,4,5,5,5,3,4,5,5,Baik
+Acep lucky faisal,4,4,5,5,5,3,5,5,5,Baik
+Melly Agustina,5,5,5,5,5,5,5,5,5,Baik
+SUFI,5,4,5,4,5,4,5,5,5,Baik
+Wanda,5,4,5,5,5,5,4,5,5,Baik
+Cut Mauliza,5,4,5,4,5,4,4,4,4,Baik
+Alfin Rahman,5,5,4,4,5,3,4,5,4,Baik
+caca,4,4,4,4,4,4,4,4,4,Baik
+Aida,4,4,4,4,4,4,4,4,4,Baik
+fahmi,5,5,5,4,4,4,4,4,4,Baik
+Wanda Aprilia Hasibuan,4,4,4,3,3,3,3,3,5,Cukup Baik
+Nasywa Al-Firdausi,4,4,3,3,3,5,3,3,4,Cukup Baik
+Hilmia Rahma,4,4,5,3,4,5,4,3,4,Baik
+elsa,5,5,5,5,5,5,5,5,5,Baik
+Nazaruna Bin Suardi M,4,4,4,3,4,5,3,2,4,Cukup Baik
+Salsabilla Br Tarigan ,4,4,4,3,4,5,2,2,4,Cukup Baik
+Revin Syahputra,4,4,3,3,4,5,2,2,4,Cukup Baik
+Muhammad Ivan Hidayat,4,3,4,3,4,4,3,4,3,Cukup Baik
+Roki Aslam Fahlevi,5,5,5,5,5,5,5,5,5,Baik
+Ibnu Faqri,5,5,4,5,4,5,4,5,5,Baik
+Agil Juanda,4,4,4,3,3,4,4,3,4,Cukup Baik
+Sayyida Nafisa,2,2,1,2,1,1,2,1,2,Kurang Baik
+Eri Fazriah Tambunan,4,5,5,4,4,4,4,5,4,Baik
+Deni Putri Utami,3,3,4,4,4,3,4,4,4,Cukup Baik
+Tasya,2,1,1,2,2,2,2,2,2,Kurang Baik
+Rahmawati,5,5,4,4,4,4,4,4,4,Baik
+Salwa Ramadhani,3,3,3,4,3,3,4,4,4,Cukup Baik
+Mutiara Rizky Sya'bani,1,2,1,2,2,1,1,2,1,Kurang Baik
+Rifka khairuna,5,5,4,5,5,4,4,4,5,Baik
+IZZHUN NAZHIF SY NST,3,3,4,3,3,3,3,4,3,Cukup Baik
+Irvan Turhamun,1,1,2,2,1,2,1,2,2,Kurang Baik
+Rizki Dian Pratama,4,5,4,4,4,4,4,5,4,Baik
+ALHUDA HABIB SITORUS,3,4,4,3,3,4,4,4,4,Cukup Baik
+Zahara Riauna,1,1,2,1,1,1,2,2,1,Kurang Baik
+Nurmaya Sari,5,5,4,4,4,5,4,4,4,Baik
+Gebby aviva zakky,3,4,4,3,4,4,4,3,3,Cukup Baik
+SINTIA,1,1,2,1,1,2,2,1,2,Kurang Baik
+Rani Sintia,4,5,4,4,5,4,5,5,4,Baik
+Lisa Dwi Yana,4,4,3,4,3,3,3,4,3,Cukup Baik
+Tiara Minda Arifa,2,2,1,2,1,1,2,2,2,Kurang Baik
+Alayda Zaielamy putri,4,5,5,5,5,4,5,5,4,Baik
+Ivan Tomu Pandapotan.S,3,4,4,4,3,3,3,4,3,Cukup Baik
+Muhammad Pavel Askari,1,1,2,2,1,2,1,2,2,Kurang Baik
+T. Muhammad Daffa Rihayat,5,4,5,5,4,4,4,5,5,Baik
+Hafiz Prisamahyuza,3,3,3,4,3,3,4,4,3,Cukup Baik
+CUT MUTIA,2,1,2,2,1,2,1,2,2,Kurang Baik
+Lidya Beru Tarigan,4,5,4,5,5,5,5,4,4,Baik
+Laina Fadhillah,3,3,4,3,3,3,3,4,4,Cukup Baik
+Meulu Asvia,1,1,1,2,2,2,1,2,1,Kurang Baik
+Hafidal musfira,5,5,5,5,4,5,4,5,4,Baik
+Putri Zulfia,4,4,4,4,3,3,4,3,3,Cukup Baik
+Fitri,1,1,2,2,2,1,1,1,1,Kurang Baik
+Laudria Amanda,5,5,5,4,5,4,4,4,4,Baik
+Dedi Syahputra,3,3,3,4,4,4,3,4,4,Cukup Baik
+Muhammad Fikri Akbar,2,2,1,2,1,1,1,1,1,Kurang Baik
+Muhammad Zuhdi,5,5,4,4,4,5,4,4,4,Baik
+PUTRI NABILLA,4,3,3,4,3,4,4,4,4,Cukup Baik
+Olga Puspa Dinata,2,2,1,2,1,1,2,1,1,Kurang Baik
+Nora Zikah,4,5,5,5,5,4,5,5,4,Baik
+Ade Adis Syahputri,4,3,3,4,4,4,4,3,3,Cukup Baik
+Aida Rahmi,1,1,2,2,2,1,1,2,2,Kurang Baik
+FADILLA PUTRI SIREGAR,4,4,5,5,4,5,4,5,5,Baik
+Sahrina Saumi,4,4,4,3,4,3,3,4,3,Cukup Baik
+Cut Shakira Nedi,2,2,2,2,2,2,1,1,1,Kurang Baik
+Ulfa Nadia,4,5,4,4,5,5,4,5,4,Baik
+Andri Pratama Sipayung,3,3,3,4,4,3,4,3,4,Cukup Baik
+Chairul Rizal,1,2,1,2,2,2,1,2,2,Kurang Baik
+JUHARMANSAH,4,4,5,4,5,4,4,4,4,Baik
+Assegaf Ali Akbar,3,4,3,3,3,3,4,3,4,Cukup Baik
+Muzkiyati,1,2,1,2,1,1,2,2,1,Kurang Baik
+Fitri Rahmadani,5,5,4,5,5,5,5,5,5,Baik
+Faddila Fadliani,4,3,4,3,3,3,4,3,3,Cukup Baik
+Tanti Fitria Ningsih,2,2,1,2,1,1,2,1,1,Kurang Baik
+Sarmaita Pasaribu,5,5,4,4,5,5,4,4,5,Baik
+Deby farazilah,3,3,3,3,3,3,3,4,4,Cukup Baik
+Irhamna,2,2,2,2,1,1,2,1,1,Kurang Baik
+TIARA ANATASYA,5,5,4,5,4,4,4,5,4,Baik
+Kristian Adinata Simanjuntak,3,3,4,3,3,4,4,3,3,Cukup Baik
+Fakhrulrazy,2,2,2,2,1,2,2,1,2,Kurang Baik
+Iqbal ferdiansyah,4,5,5,4,4,5,4,4,5,Baik
+Arief,4,3,3,3,4,4,4,3,4,Cukup Baik
+Reza hafiz,2,2,1,2,1,2,2,1,1,Kurang Baik
+Cut Maulia,5,5,4,4,4,4,5,4,5,Baik
+Shintia,3,4,3,3,3,4,4,4,3,Cukup Baik
+Saripah Aini,1,2,1,1,2,1,2,2,1,Kurang Baik
+Toyba Husnul Khotimah Hasibuan,5,5,5,4,5,4,4,4,5,Baik
+Sahta Valentina Banurea,3,4,4,3,4,4,4,4,4,Cukup Baik
+Aura zauja devina,2,1,1,1,1,1,2,1,1,Kurang Baik
+Rizka Hilmi Putri,4,5,4,5,4,4,5,5,4,Baik
+Ridho Diaz Ramadhan,3,4,3,4,3,4,3,4,4,Cukup Baik
+Andika Pratama,2,1,1,1,1,1,1,2,2,Kurang Baik
+Nur Alfi Sahrin Purba,4,5,5,5,5,4,5,5,5,Baik
+Cardiva Juanda Pramudia Hsb,3,3,3,4,3,4,4,3,4,Cukup Baik
+Nailul Masri Azqia,2,2,1,2,2,2,2,1,1,Kurang Baik
+Nur hazlinda hasibuan,4,4,5,4,4,5,5,5,5,Baik
+Taravia Fauza,3,3,3,4,3,4,3,3,4,Cukup Baik
+Ema Safwani,2,2,1,2,1,2,2,2,2,Kurang Baik
+Aprilia Endelina Inwasef,5,4,5,5,5,4,4,4,4,Baik
+Amelia Putri Elfiani,4,3,3,4,3,4,4,3,4,Cukup Baik
+Fitriana,2,1,1,1,1,2,2,1,2,Kurang Baik
+Nur Afnida Yanti,5,5,5,5,4,5,5,4,5,Baik
+Bagoes Sajiwo,3,4,4,3,3,3,3,3,4,Cukup Baik
+Muhammad Hafidz Akbar,1,1,1,1,2,1,1,2,2,Kurang Baik
+AL FAATHIR FAJAR SIREGAR,4,4,4,4,4,5,5,4,5,Baik
+MUHAMMAD MUHIBBUN,4,3,4,4,3,3,3,3,4,Cukup Baik
+Nazila Rahmani,1,2,2,2,2,2,2,2,1,Kurang Baik
+RIKA MARDYANA HARAHAP,4,5,5,4,4,4,5,5,5,Baik
+Hermalia Syahfira,4,3,4,3,3,4,3,4,3,Cukup Baik
+Alya Almayda,2,1,2,2,1,1,1,2,2,Kurang Baik
+Riska Savira,5,5,5,4,4,4,4,5,5,Baik
+Zahra,3,4,4,4,3,3,3,3,3,Cukup Baik
+DIOLA,1,1,1,1,1,1,1,2,2,Kurang Baik
+Vera Malinda Zk,5,5,5,5,5,5,4,5,5,Baik
+Surya Darma Sipayung,3,3,3,4,3,3,4,4,4,Cukup Baik
+Raihan Fajiral,1,1,1,2,2,2,1,2,2,Kurang Baik
+Defri Salwan,4,4,5,5,5,4,5,4,5,Baik
+Rabi aula,4,3,3,3,4,4,3,3,3,Cukup Baik
+Sinta Wulandari,2,1,2,1,2,2,1,2,2,Kurang Baik
+Suci Ramadhani Siregar,4,5,5,5,5,5,4,4,4,Baik
+Ella Anzly,4,3,3,3,3,4,3,4,3,Cukup Baik
+Yuliana,1,2,1,2,1,1,1,1,1,Kurang Baik
+Bunga Laura,4,4,5,4,5,5,5,5,4,Baik
+Raiyatul Rizka,3,4,3,4,4,4,4,3,4,Cukup Baik
+Vina Dwi Winata,1,2,2,2,1,1,2,1,2,Kurang Baik
+Sartika,5,5,4,4,5,4,5,4,5,Baik
+Abdul Rahman Siagian,3,3,3,3,3,4,4,3,4,Cukup Baik
+Riski Ramadhan,1,2,2,2,1,2,1,2,1,Kurang Baik
+Gusria Fenda,4,5,4,5,4,4,4,5,5,Baik
+Fattahillah Rahmanda Harahap,3,4,3,3,4,3,4,4,3,Cukup Baik
+Siti Hasnah,1,1,1,1,2,1,1,2,2,Kurang Baik
+NOVA WARDANI,5,4,4,5,4,4,5,4,4,Baik
+Cyntia Alinda,4,3,3,3,4,3,3,3,3,Cukup Baik
+Karina Sukma Anjani,2,1,1,1,1,2,2,2,2,Kurang Baik
+Bela Puspita Putri Adelia,4,5,4,5,5,4,5,5,5,Baik
+RATNA SARI SIREGAR,3,4,4,3,4,4,3,3,3,Cukup Baik
+Cut Safani,1,2,2,1,1,1,2,1,1,Kurang Baik
+Mauliza Safonna,4,5,5,4,5,4,5,4,5,Baik
+Muhammad Arif,3,3,3,4,3,3,3,3,3,Cukup Baik
+Harits Fauzan,1,2,1,1,2,1,1,2,1,Kurang Baik
+ARIA PUTRA PRATAMA,4,4,5,5,4,4,4,4,4,Baik
+MUHAMMAD IZZULHAQ AKBAR,3,3,3,3,3,3,3,3,3,Cukup Baik
+Mutia Dwi Nova,1,2,1,1,2,2,1,1,2,Kurang Baik
+MIRA MAULIZA,5,4,5,4,5,4,4,5,4,Baik
+Annisa,3,3,3,4,4,3,4,3,4,Cukup Baik
+Putri Aulia Sari,1,2,1,2,1,1,2,2,2,Kurang Baik
+RIZKI DIAN SHINTA,4,4,4,5,5,5,5,5,5,Baik
+Cut Salsabila Putri,3,4,4,3,3,4,4,4,3,Cukup Baik
+RIKA WULANDARI,2,2,2,1,1,2,1,1,2,Kurang Baik
+Lidaini Magfirah,4,4,5,4,4,4,5,5,4,Baik
+Hafizhul shafril,3,3,3,3,3,3,3,4,3,Cukup Baik
+FADILLAH RIZKIA PUTRA,1,2,1,2,2,2,2,2,2,Kurang Baik
+HAFIDZ ALHIDAYAT,5,5,4,4,4,5,5,5,4,Baik
+Hizam Radansyah Saragih,4,3,3,3,4,3,3,3,4,Cukup Baik
+Sarah adinda,1,1,1,2,2,2,2,2,2,Kurang Baik
+Veni Aulia Sari,5,4,4,5,5,5,4,5,5,Baik
+Suprianti,4,4,4,3,4,4,4,4,4,Cukup Baik
+Nurmaimi,2,2,1,2,2,2,1,1,2,Kurang Baik
+Nayya Fitri Pardede,4,4,4,4,5,4,5,4,5,Baik
+Intan suwarni,3,4,3,3,3,3,3,3,3,Cukup Baik
+cut pransiska yohanna,1,2,2,1,2,1,1,1,2,Kurang Baik
+Raihan Adyani,4,4,5,4,4,4,4,4,5,Baik
+Chairil Adha Nst,3,3,4,3,4,4,3,3,3,Cukup Baik
+M.rafly,2,1,1,2,2,1,2,1,1,Kurang Baik
+Affan Syafiq Azzikri,5,4,5,4,5,5,4,5,5,Baik
+Fathur Razi Zulikhsan,4,4,3,4,3,3,4,4,3,Cukup Baik
+ZULFA SALSABILA,1,2,2,1,1,2,2,1,2,Kurang Baik
+Nanda Juniarni Putri,5,5,5,5,5,4,4,5,4,Baik
+SITI KHAFIJAH,3,4,3,3,3,3,4,3,4,Cukup Baik
+HIKMAH,1,2,1,2,2,1,1,2,2,Kurang Baik
+Ashiva Lahya,4,5,5,4,5,5,5,4,4,Baik
+Ulyatul Husna,4,4,3,4,3,4,3,3,3,Cukup Baik
+Nisa Afrillya,2,1,1,2,2,2,1,1,1,Kurang Baik
+Sylva Raisya Khalyla,5,4,5,4,5,4,4,4,5,Baik
+NUZULUL KARIM,4,3,3,4,4,4,3,4,4,Cukup Baik
+M.Ramadhan Subhi,2,2,2,2,1,1,2,2,1,Kurang Baik
+Al Fathir Farhat,4,5,5,4,5,5,5,4,5,Baik
+Salwa Fidia,3,3,4,4,3,3,4,4,3,Cukup Baik
+Ega Erika Ramadani,2,1,2,1,1,1,1,2,1,Kurang Baik
+Rima Seprida Br Siregar,5,5,4,5,4,5,4,5,5,Baik
+Syifa Thahira Yusral,4,4,3,3,3,3,4,4,4,Cukup Baik
+Indah Maharani,1,2,1,2,2,1,1,2,2,Kurang Baik
+sherly putri aswika,4,4,5,5,4,5,5,4,5,Baik
+MAHLIDAYANI,3,4,3,4,3,3,3,4,3,Cukup Baik
+Sabila Rahmatillah,1,2,1,2,2,2,1,2,1,Kurang Baik
+Utiya Sari,4,4,5,4,5,5,5,5,4,Baik
+Marganda Munthe,4,4,3,4,3,3,4,4,3,Cukup Baik
+Luqman Alfaqih,2,1,1,1,1,2,2,2,2,Kurang Baik
+Muhammad Hidayat Putra,5,4,4,5,5,5,5,4,4,Baik
+Abdul Hafizh Nasution,4,4,4,4,3,3,3,4,3,Cukup Baik
+Tahara,2,2,2,2,1,1,1,1,2,Kurang Baik
+silvia mauliddina,5,5,4,5,4,4,5,5,5,Baik
+Arini Kusumaningrum,3,3,4,3,3,3,4,4,4,Cukup Baik
+Eka Dwi Pertiwi,1,2,2,2,1,1,1,1,2,Kurang Baik
+Raisha Uswana,5,4,4,4,4,4,5,5,4,Baik
+Suci Ramadhani,3,4,3,4,4,4,3,3,3,Cukup Baik
+Siti Wahyuni,2,2,1,2,2,1,2,2,1,Kurang Baik
+Sherryl Vania,5,5,5,5,5,4,4,5,4,Baik
+RIZKY DIRYAN MARGOLANG,3,4,4,4,3,3,4,3,3,Cukup Baik
+Muhammad Rifqi,2,1,1,1,2,1,2,1,1,Kurang Baik
+Chairil Anwar,5,4,5,4,4,5,5,4,5,Baik
+Putri Andriani,4,3,4,4,4,4,4,4,4,Cukup Baik
+Mutia Sarah Phonna,1,1,1,2,2,1,2,1,2,Kurang Baik
+Hikma Mei Lisa,5,5,4,5,5,5,5,5,5,Baik
+Ulfa Zahara,3,3,3,3,3,3,3,3,4,Cukup Baik
+Syarbaniati,2,1,2,1,1,1,2,2,2,Kurang Baik
+Raudhatul Jannah,5,5,4,4,4,5,4,5,4,Baik
+NURAENA,3,4,3,3,3,3,3,3,4,Cukup Baik
+PUTRI SRI ALISIA NABILA,1,1,1,2,2,2,2,1,2,Kurang Baik
+Syahyana Iswari,5,4,4,4,4,5,5,4,4,Baik
+Arief Maulana,4,3,3,3,4,4,3,4,4,Cukup Baik
+Rizkyna Putra,2,1,1,2,2,2,1,2,1,Kurang Baik
+Dyah Sry Selly Br Manurung,5,4,4,5,4,4,5,4,5,Baik
+Amanda Widya,3,4,3,4,3,4,3,3,3,Cukup Baik
+Putri Inayatillah,1,2,1,2,1,2,1,2,2,Kurang Baik
+Lasmarito Siagian,5,4,4,4,4,4,5,4,4,Baik
+Nadya Eka Priani,4,3,3,3,3,3,3,4,3,Cukup Baik
+Cut Shaula Naira,1,2,2,2,2,1,2,2,2,Kurang Baik
+Masyithah Hasnura,5,4,5,5,5,4,5,5,5,Baik
+Juliana Situngkir,4,4,4,3,3,4,4,3,4,Cukup Baik
+Ichtiara fhadila,1,2,1,2,1,1,2,2,2,Kurang Baik
+RAISYAH EKA ABDILLA,4,5,5,5,5,4,4,5,5,Baik
+Yusuf Gunawan,3,4,3,4,3,3,3,4,4,Cukup Baik
+Sarifudin,2,1,1,2,2,1,1,2,2,Kurang Baik
+Mayendra,4,5,5,5,5,5,5,5,5,Baik
+Alief Putra Arabi,3,3,3,3,4,4,3,4,3,Cukup Baik
+Naila Salsabila Kusayuningrum,2,2,1,2,1,2,2,2,1,Kurang Baik
+SYAQINAH BEBY LIWANI,5,4,4,4,4,4,5,4,4,Baik
+Siti Haliza,4,4,4,3,4,3,3,3,4,Cukup Baik
+DINDA KARUNIA PUTRI,1,2,1,1,2,2,1,1,1,Kurang Baik
+Yessa Marcella,5,4,4,5,4,5,5,5,5,Baik
+INTAN SAFIRA,4,3,3,4,4,3,4,4,4,Cukup Baik
+Matahari Suhaimi,1,2,2,1,2,2,1,2,1,Kurang Baik
+Rabitha Canny Fatiha Lubis,5,4,4,4,4,5,5,5,5,Baik
+Nanda,3,4,3,4,3,4,3,4,4,Cukup Baik
+M Rohid Khadafy,1,2,2,2,1,1,2,2,1,Kurang Baik
+Heru Aryasuta,4,4,4,5,4,5,5,4,4,Baik
+Irfan,4,4,3,4,4,4,3,4,4,Cukup Baik
+Nita Sapitri,1,2,1,2,1,2,2,1,1,Kurang Baik
+Elfina,5,4,5,4,4,5,5,5,5,Baik
+Elviga Dwi Sevia,4,4,3,3,3,3,4,3,4,Cukup Baik
+marchyarram soenia,2,2,1,2,1,1,1,1,1,Kurang Baik
+Rizka Anggraini,5,5,5,4,4,5,4,5,4,Baik
+Anis Ilyana,3,4,4,4,3,4,4,3,3,Cukup Baik
+Siti Fatimah,2,2,1,2,1,2,2,1,2,Kurang Baik
+Merry Angelyka,5,4,5,5,5,4,4,5,4,Baik
+Yuda Mahendra,4,4,4,3,4,4,4,4,4,Cukup Baik
+Rahmat Widodo,2,1,1,1,1,2,2,1,1,Kurang Baik
+FAUZAN ARBI LUBIS,4,5,4,4,5,5,4,5,4,Baik
+Syahrul Ramadhan,3,3,4,3,4,4,3,3,3,Cukup Baik
+Nur Hazizah,2,2,1,1,2,1,2,1,1,Kurang Baik
+Alfiyah Mutiafifah Sipahutar,4,4,5,4,5,4,4,4,5,Baik
+Ritayani,3,4,3,4,4,3,4,4,3,Cukup Baik
+Nabila,2,2,1,1,2,1,2,1,1,Kurang Baik
+Zahrani Ulzannah Br.Sinaga,4,4,4,4,5,4,4,5,5,Baik
+Humaira,4,3,3,4,4,3,4,3,3,Cukup Baik
+Cut Tiara Ananda,1,2,2,2,2,2,1,2,2,Kurang Baik
+Ahda sabilla S,5,4,4,4,4,4,4,4,4,Baik
+Herwindo Ritonga,3,3,4,4,3,3,3,4,4,Cukup Baik
+Muhammad Rio Rezky,2,1,1,2,1,1,2,1,1,Kurang Baik
+Fadhal Dzakwan,5,4,4,5,5,5,4,5,5,Baik
+Safrinanda,4,3,4,3,4,4,3,4,3,Cukup Baik
+LILI AMELIA,2,2,2,2,1,1,2,2,1,Kurang Baik
+Putri Diningsih,4,5,5,5,4,4,4,4,5,Baik
+sumarmi,3,4,3,3,4,3,3,3,3,Cukup Baik
+Tineke Anggita Damanik,2,2,1,1,1,1,2,1,2,Kurang Baik
+Nurafni Hajar,5,4,4,4,4,4,4,5,4,Baik
+Armila,3,3,4,4,3,3,3,3,4,Cukup Baik
+Miftahul Jannah,2,2,2,1,2,1,1,2,2,Kurang Baik
+Silvani Anjelita,5,5,4,4,4,4,5,5,5,Baik
+Krisnanda Lucky,3,4,3,4,3,4,3,3,4,Cukup Baik
+EIZU SATRIA LUBIS,1,1,1,2,2,2,2,2,2,Kurang Baik
+M Makmur Nasution,4,4,5,4,5,5,5,4,4,Baik
+Tariesya Putri Nurial,3,3,3,4,4,4,3,4,4,Cukup Baik
+Tiara Puspita Sari,2,1,1,1,2,1,2,2,2,Kurang Baik
+ISNAINI,4,4,4,5,4,4,5,5,5,Baik
+FADILAH FALITA FAUNI,4,3,3,3,4,4,3,3,3,Cukup Baik
+Putri Ramadhani,2,1,1,2,2,2,2,1,2,Kurang Baik
+Salsabila Amara Ahmad,5,4,4,5,4,5,5,4,5,Baik
+Fira Husnah Fadillah,4,3,3,4,4,3,3,3,3,Cukup Baik
+SALMA KHARIDA,1,1,1,1,2,2,2,2,1,Kurang Baik
+Nurul Azkiani,5,4,5,5,5,4,4,4,4,Baik
+Dzaky Ananta,4,4,4,4,3,4,3,3,3,Cukup Baik
+Munawir,1,2,1,1,1,2,1,2,1,Kurang Baik
+Reyhan Nugroho,5,5,4,5,4,4,4,5,4,Baik
+Faradila azwa,3,3,3,4,3,3,4,3,4,Cukup Baik
+Nova Mauliana,1,1,1,2,2,1,1,1,2,Kurang Baik
+Tasya Aulia,5,5,4,4,5,5,4,5,4,Baik
+Umi kasum,4,4,3,4,4,4,3,4,3,Cukup Baik
+Ulfa Humaira,1,2,1,2,1,1,1,2,2,Kurang Baik
+Amanda Fitri,5,4,4,4,4,5,5,4,5,Baik
+Eriska Hamida Sihotang,3,3,4,3,3,3,4,3,4,Cukup Baik
+Marsya Dwi Azzahra,2,1,1,1,1,1,2,2,1,Kurang Baik
+Ayu Nabila,5,4,5,5,4,4,4,5,5,Baik
+Hafiz Benar Silangit,4,4,3,3,3,3,4,3,3,Cukup Baik
+Muhammad Hafiz,2,1,1,1,1,2,2,1,2,Kurang Baik
+Muhammad Fachriza Amali,4,5,5,5,5,5,5,5,5,Baik
+M Luthfi Baheram,3,3,3,4,3,4,4,3,3,Cukup Baik
+Zuratun Nafisa,2,1,2,2,1,2,2,2,2,Kurang Baik
+HAFSAH HAYANI HUTABARAT,5,4,4,4,5,4,4,4,5,Baik
+RAHMAWATI,3,4,3,3,3,3,4,4,4,Cukup Baik
+SONYA AMELIA,2,2,1,1,1,1,1,1,1,Kurang Baik
+Suhaibatul Aslamiyah,4,5,4,4,5,4,4,4,4,Baik
+MUSLIMATUL MAGFIRAH,3,4,4,3,3,3,3,4,4,Cukup Baik
+Nurhaliza,1,2,2,2,2,1,2,1,2,Kurang Baik
+Ayu Andira,5,4,5,4,4,5,5,4,4,Baik
+Ananda Prasetio Simanjuntak,4,4,3,3,4,3,4,3,4,Cukup Baik
+Baharuddin Ali Tanjung,1,1,2,1,1,2,1,2,2,Kurang Baik
+Sultan Khairul Akbar,5,4,4,4,4,5,5,4,4,Baik
+Al-Akhfas Ridwan Daulay,3,4,3,3,3,4,4,4,3,Cukup Baik
+Sara Jumaila,1,2,2,2,1,2,1,1,1,Kurang Baik
+Ayu Devi Syaqila,5,5,5,4,5,4,4,4,5,Baik
+Raviqa,4,3,4,4,4,4,3,3,3,Cukup Baik
+TASSYA WULANDARI,1,1,2,2,2,2,2,1,2,Kurang Baik
+Nessa Andriani,5,5,5,4,4,4,4,5,4,Baik
+Nurhaini Ginting,4,4,3,4,3,4,3,3,4,Cukup Baik
+Asa Sonia Siagian,1,2,2,2,2,2,1,2,2,Kurang Baik
+Lutfiah Aisyah,5,5,5,5,5,5,5,4,4,Baik
+Dwi Yolansah Purba,3,3,3,3,4,3,3,3,4,Cukup Baik
+Bendi Candra,2,1,1,2,1,1,1,1,2,Kurang Baik
+Azhari Ramadhan,4,5,4,5,4,5,5,5,5,Baik
+Aulia Rahmad,4,3,3,3,3,3,4,3,3,Cukup Baik
+Putri Mandasari,2,2,2,2,1,1,2,1,2,Kurang Baik
+SITI LATIFAH HUSNA,5,4,5,4,5,5,5,4,4,Baik
+Putri Maulizar,3,3,3,3,3,3,4,3,4,Cukup Baik
+Rapidawati,2,2,1,2,1,2,1,2,1,Kurang Baik
+Adelia Riswani,5,4,4,5,4,4,4,4,4,Baik
+Desti Farah Dilla,4,3,3,3,4,3,4,3,4,Cukup Baik
+Adra Shahira Akeyla,2,2,2,1,2,2,1,1,1,Kurang Baik
+Adinda Annisa,4,5,5,5,5,4,4,4,4,Baik
+Hibrizi Fawwat Siregar,3,4,4,3,3,3,3,4,3,Cukup Baik
+AZRI ANDRIANSYAH,2,1,2,1,2,1,2,1,1,Kurang Baik
+ARIF RAHMANI HAKIM,4,4,4,5,5,5,5,4,4,Baik
+Ari Resta,3,3,3,4,3,4,3,3,3,Cukup Baik
+Syarifah Aini,2,1,1,2,1,1,2,1,1,Kurang Baik
+Halimatussakdiah,5,4,4,4,4,5,4,5,5,Baik
+Syahri Rachmayana,3,4,4,4,4,4,3,4,3,Cukup Baik
+Rupina Manurung,1,2,2,2,2,2,2,1,2,Kurang Baik
+Cut Salaisya Fari,5,5,4,4,5,4,4,5,4,Baik
+nadya putri dwinta,3,4,3,3,3,3,4,3,3,Cukup Baik
+Addiya Cahya Jiwane,1,1,2,2,2,1,2,2,2,Kurang Baik
+Novila Dira,4,5,5,4,4,5,4,5,4,Baik
+Yuda Pratama,4,4,4,4,3,3,3,3,3,Cukup Baik
+Muhammad Fazil,1,1,1,2,1,1,1,2,1,Kurang Baik
+Abdul Hanif Akbar,5,4,4,4,4,4,5,4,4,Baik
+M.ISRA BAHREIZI MATONDANG,3,3,3,3,4,4,3,3,3,Cukup Baik
+Zulaifah Ulaiya,2,2,2,2,2,1,1,2,1,Kurang Baik
+Puspita Rani,5,4,5,4,5,5,5,5,4,Baik
+Aderi Azriah Pane,4,3,3,3,3,4,4,3,4,Cukup Baik
+Cut Azalia Zuhra,2,2,1,2,2,2,1,1,1,Kurang Baik
+Zahira Oktafia,4,5,5,5,4,4,5,5,5,Baik
+Rauzatul Umaina,3,3,3,3,4,3,3,4,3,Cukup Baik
+Aina fazla,2,1,1,1,2,1,2,2,1,Kurang Baik
+Maulina Putri,5,4,4,5,4,5,5,5,5,Baik
+Micco Anthony Putra,4,3,3,3,4,4,3,4,4,Cukup Baik
+Mahyul Fattah,2,1,1,1,1,2,2,1,2,Kurang Baik
+Alwin Zuhriandi Manalu,4,4,5,4,5,5,5,4,4,Baik
+Kamila,4,3,3,3,4,4,4,4,3,Cukup Baik
+Anggi Pradini,1,2,2,2,1,2,1,2,2,Kurang Baik
+Chindy Hany,5,4,5,5,4,5,5,4,5,Baik
+Desy Al Fitryanti,4,3,3,3,4,3,3,3,3,Cukup Baik
+Melva Suci Rahayu,1,1,1,2,1,1,1,1,2,Kurang Baik
+Dalila Karimah Siregar,4,5,4,4,4,5,5,4,4,Baik
+Putri Nazirah,3,3,4,4,3,4,3,4,3,Cukup Baik
+PATHIA,1,1,2,1,2,1,2,2,1,Kurang Baik
+Cindy Antika Putri,4,5,4,4,5,4,4,4,5,Baik
+Khairul Fahmi Ritonga,3,4,4,3,3,4,4,3,3,Cukup Baik
+Munazzahriel,2,1,2,2,2,1,2,2,1,Kurang Baik
+Denhaz Pattra Affiza,5,4,4,5,5,5,4,5,4,Baik
+Alfi Nawawi Lubis,3,4,4,3,3,3,4,4,4,Cukup Baik
+WIDIA ASTUTI,2,2,2,2,1,2,2,1,2,Kurang Baik
+Musyrifa Asra,5,5,4,5,4,4,5,4,4,Baik
+NURMALA,3,4,4,3,4,3,4,3,3,Cukup Baik
+Rahmati Chairi Zulfah,1,2,2,1,1,1,1,1,2,Kurang Baik
+Putri Syarfati,5,4,4,4,4,5,4,5,4,Baik
+Julia Amanda,3,4,3,3,3,3,4,3,4,Cukup Baik
+Septia Mulya Ulfa,2,2,2,2,2,1,1,2,2,Kurang Baik
+Kinanti Sekarwangi,4,5,5,5,4,4,5,4,5,Baik
+Khairul ahyar,3,4,3,4,4,4,3,3,3,Cukup Baik
+Muhammad andrea syahputra,1,1,1,2,2,2,2,1,2,Kurang Baik
+Marsa Hafidh Hidayat,5,4,4,4,4,5,5,4,5,Baik
+HAFIIZH,4,4,3,4,3,3,4,4,4,Cukup Baik
+Shabariah,1,1,1,2,2,2,1,1,2,Kurang Baik
+Vita Erlita,4,5,4,5,4,5,5,4,4,Baik
+Dhea Andesta,4,3,3,3,3,3,3,3,4,Cukup Baik
+Alya Humaira,2,2,2,1,1,2,2,2,2,Kurang Baik
+Riska Fazira,5,4,4,4,4,4,5,5,5,Baik
+Distifa Husna Salsabilla,3,4,4,3,3,3,3,3,4,Cukup Baik
+Risma Lila,2,2,2,2,1,2,1,1,1,Kurang Baik
+Nadia Rizatul Riski,5,5,5,4,4,5,5,4,4,Baik
+Aris Pranata,3,4,3,3,3,3,3,3,3,Cukup Baik
+Muhammad Afdhal,2,1,1,1,2,2,2,2,2,Kurang Baik
+Muhammad Iqbal Juliansyah,4,5,4,5,5,4,5,5,4,Baik
+Alpisa Karbina Br Surbakti,4,3,4,3,4,3,3,3,4,Cukup Baik
+Shelly Kumala,2,1,1,2,1,2,2,2,2,Kurang Baik
+Khairunnisa Wulandari,4,4,5,5,4,4,4,5,4,Baik
+Yulia Syarif,3,3,4,4,3,4,3,3,4,Cukup Baik
+Isra Jannah Yanti Zai,2,2,1,1,2,1,2,2,2,Kurang Baik
+dinda putri syawla,5,4,5,5,5,4,4,5,5,Baik
